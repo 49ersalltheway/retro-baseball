@@ -1,38 +1,30 @@
+function showSaves() {
+    document.getElementById("title-screen").style.display = "none";
+    document.getElementById("save-screen").style.display = "flex";
+}
 
-let homeScore = 0;
-let awayScore = 0;
-let inning = 1;
+function loadSave(number) {
+    let saved = localStorage.getItem("retroBaseballSave" + number);
 
-function startGame() {
-    document.getElementById("game").innerHTML = `
-        <h2>PLAY BALL!</h2>
-        <p>HOME: ${homeScore} | AWAY: ${awayScore}</p>
-        <p>INNING: ${inning}</p>
-        <h3>You're up to bat!</h3>
-        <button onclick="swing()">SWING!</button>
+    if (!saved) {
+        localStorage.setItem(
+            "retroBaseballSave" + number,
+            JSON.stringify({ created: true })
+        );
+    }
+
+    document.getElementById("save-screen").innerHTML = `
+        <h1>RETRO BASEBALL</h1>
+        <h2>SAVE ${number}</h2>
+        <p>YOUR FRANCHISE</p>
+        <button onclick="showSaves()">BACK</button>
     `;
 }
 
-function swing() {
-    let result = Math.random();
+function deleteSave(number) {
+    let saved = localStorage.getItem("retroBaseballSave" + number);
 
-    let message = "";
-
-    if (result < 0.15) {
-        homeScore += 1;
-        message = "HOME RUN!";
-    } else if (result < 0.40) {
-        message = "BASE HIT!";
-    } else if (result < 0.65) {
-        message = "FOUL BALL!";
-    } else {
-        message = "STRIKE!";
+    if (saved && confirm("Delete Save " + number + "?")) {
+        localStorage.removeItem("retroBaseballSave" + number);
     }
-
-    document.getElementById("game").innerHTML = `
-        <h2>${message}</h2>
-        <p>HOME: ${homeScore} | AWAY: ${awayScore}</p>
-        <p>INNING: ${inning}</p>
-        <button onclick="startGame()">NEXT PITCH</button>
-    `;
 }
