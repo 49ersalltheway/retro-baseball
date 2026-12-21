@@ -1,1 +1,135 @@
+* {
+    box-sizing: border-box;
+}
 
+body {
+    margin: 0;
+    background: #172b22;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    text-align: center;
+}
+
+#title-screen {
+    min-height: 100vh;
+    padding: 25px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1 {
+    color: #f5d76e;
+    font-size: clamp(22px, 5vw, 48px);
+    text-shadow: 4px 4px #7b4029;
+    margin: 25px 0;
+}
+
+.stadium {
+    width: min(95vw, 850px);
+    height: 450px;
+    background: #263d50;
+    border: 8px solid #a76b3c;
+    overflow: hidden;
+    position: relative;
+}
+
+.crowd {
+    height: 100px;
+    background: repeating-linear-gradient(
+        90deg,
+        #344f67 0px,
+        #344f67 20px,
+        #26394c 20px,
+        #26394c 40px
+    );
+    padding: 30px 0;
+    font-size: 22px;
+}
+
+.field {
+    position: relative;
+    height: 350px;
+    background: #438344;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 100%, 0 100%);
+}
+
+.diamond {
+    position: absolute;
+    width: 230px;
+    height: 230px;
+    background: #b97845;
+    transform: rotate(45deg);
+    bottom: -105px;
+    left: calc(50% - 115px);
+    border: 5px solid white;
+}
+
+.player {
+    position: absolute;
+    font-size: 32px;
+    z-index: 2;
+}
+
+.pitcher {
+    top: 48%;
+    left: 48%;
+}
+
+.batter {
+    bottom: 15px;
+    left: 25%;
+}
+
+.first {
+    bottom: 28%;
+    right: 25%;
+}
+
+.second {
+    top: 35%;
+    right: 42%;
+}
+
+.third {
+    bottom: 28%;
+    left: 25%;
+}
+
+.shortstop {
+    top: 35%;
+    left: 42%;
+}
+
+.outfield1 {
+    top: 12%;
+    left: 20%;
+}
+
+.outfield2 {
+    top: 8%;
+    left: 48%;
+}
+
+.outfield3 {
+    top: 12%;
+    right: 20%;
+}
+
+#start-button {
+    background: #d84b38;
+    color: white;
+    border: 4px solid #8c2e25;
+    padding: 18px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.4;
+    }
+}
