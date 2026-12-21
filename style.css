@@ -224,12 +224,12 @@ button:active {
     width: 100%;
     height: 100vh;
     height: 100dvh;
-    padding: 35px;
+    padding: 25px 40px;
     background: var(--background);
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 30px;
+    gap: 25px;
 }
 
 #career-screen h1 {
@@ -237,23 +237,49 @@ button:active {
     text-shadow: 3px 3px var(--dark);
 }
 
-.career-box {
-    width: min(750px, 80vw);
-    padding: 35px;
+.career-options {
+    width: min(760px, 82vw);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.career-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
     background: var(--panel);
-    border: 4px solid var(--white);
-    text-align: center;
-    line-height: 2;
+    border: 3px solid var(--white);
 }
 
-.career-box h2 {
-    font-size: clamp(15px, 2.5vw, 23px);
+.career-label {
+    font-size: clamp(8px, 1vw, 11px);
 }
 
-.career-box p {
-    font-size: clamp(9px, 1.2vw, 13px);
+.career-value {
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    background: var(--dark);
+    border: 2px solid var(--white);
+    font-size: clamp(10px, 1.3vw, 14px);
 }
 
-#career-screen .continue-button {
-    align-self: flex-end;
+.career-buttons {
+    width: min(760px, 82vw);
+    display: flex;
+    justify-content: space-between;
+}
+
+.back-button {
+    min-width: 130px;
+    background: var(--red);
+}
+
+.career-continue {
+    min-width: 150px;
+    background: var(--light-blue);
 }
