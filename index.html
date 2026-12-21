@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,57 +7,74 @@
     <title>Retro Baseball</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- TITLE SCREEN -->
     <main id="title-screen">
-        <h1>RETRO BASEBALL</h1>
 
-        <div class="stadium">
-            <div class="crowd">🏟️ ⚾ 🏟️ ⚾ 🏟️</div>
-            <div class="field">
-                <div class="diamond"></div>
-                <div class="player pitcher">⚾</div>
-                <div class="player batter">🏏</div>
-                <div class="player first">🧢</div>
-                <div class="player second">🧢</div>
-                <div class="player third">🧢</div>
-                <div class="player shortstop">🧢</div>
-                <div class="player outfield1">🧢</div>
-                <div class="player outfield2">🧢</div>
-                <div class="player outfield3">🧢</div>
+        <div class="title-stadium">
+            <div class="baseball-field">
+                <div class="field-player">⚾</div>
+                <div class="field-player">🧢</div>
+                <div class="field-player">🧢</div>
+                <div class="field-player">🧢</div>
+                <div class="field-player">🧢</div>
             </div>
         </div>
 
-        <button id="start-button" onclick="showSaves()">
-            PRESS ANY BUTTON TO START
-        </button>
+        <div class="title-panel">
+            <h1>★ RETRO BASEBALL ★</h1>
+            <button onclick="showSaves()">
+                PRESS ANY BUTTON TO START
+            </button>
+        </div>
+
     </main>
 
-    <main id="save-screen" style="display:none">
-        <h1>RETRO BASEBALL</h1>
-        <h2>SELECT SAVE</h2>
 
-        <div class="save-list">
+    <!-- SAVE SELECTION SCREEN -->
+    <main id="save-screen">
+
+        <h1>★ RETRO BASEBALL ★</h1>
+
+        <div class="save-container">
+
             <div class="save-row">
                 <button class="delete-button" onclick="deleteSave(1)">X</button>
-                <div class="save-box" id="save-1">SAVE 1</div>
-                <button onclick="loadSave(1)">LOAD</button>
+                <div class="save-box">SAVE 1</div>
+                <button class="new-game-button" onclick="createSave(1)">NEW GAME</button>
             </div>
 
             <div class="save-row">
                 <button class="delete-button" onclick="deleteSave(2)">X</button>
-                <div class="save-box" id="save-2">SAVE 2</div>
-                <button onclick="loadSave(2)">LOAD</button>
+                <div class="save-box">SAVE 2</div>
+                <button class="new-game-button" onclick="createSave(2)">NEW GAME</button>
             </div>
 
             <div class="save-row">
                 <button class="delete-button" onclick="deleteSave(3)">X</button>
-                <div class="save-box" id="save-3">SAVE 3</div>
-                <button onclick="loadSave(3)">LOAD</button>
+                <div class="save-box">SAVE 3</div>
+                <button class="new-game-button" onclick="createSave(3)">NEW GAME</button>
             </div>
+
+            <div class="save-row">
+                <button class="delete-button" onclick="deleteSave(4)">X</button>
+                <div class="save-box">SAVE 4</div>
+                <button class="new-game-button" onclick="createSave(4)">NEW GAME</button>
+            </div>
+
+            <div class="save-row">
+                <button class="delete-button" onclick="deleteSave(5)">X</button>
+                <div class="save-box">SAVE 5</div>
+                <button class="new-game-button" onclick="createSave(5)">NEW GAME</button>
+            </div>
+
         </div>
+
     </main>
 
     <script src="script.js"></script>
+
 </body>
 </html>
