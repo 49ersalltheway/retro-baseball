@@ -62,7 +62,8 @@ function deleteSave(number) {
 
 // Continue to career setup
 function showNewCareer() {
-    alert("Career setup is our next screen!");
+    document.getElementById("welcome-screen").style.display = "none";
+    document.getElementById("career-screen").style.display = "flex";
 }
 
 // Keyboard controls for title screen
