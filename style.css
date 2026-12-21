@@ -12,11 +12,21 @@ body {
 
 #title-screen {
     min-height: 100vh;
-    padding: 25px 10px;
+    width: 100%;
+    padding: 15px 25px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
+}
+
+.stadium {
+    width: min(95vw, 1100px);
+    height: min(65vh, 550px);
+    background: #263d50;
+    border: 8px solid #a76b3c;
+    overflow: hidden;
+    position: relative;
 }
 
 h1 {
