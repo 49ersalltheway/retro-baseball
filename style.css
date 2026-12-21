@@ -1,166 +1,23 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* GLOBAL DESIGN */
+
+:root {
+    --background: #1768a5;
+    --panel: #2488c5;
+    --light-blue: #55b6e9;
+    --white: #ffffff;
+    --dark: #123957;
+    --border: #ffffff;
+    --red: #d94b4b;
+    --green: #328b50;
+}
+
 * {
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-    background: #172b22;
-    color: white;
-    font-family: 'Press Start 2P', monospace;
-    text-align: center;
-}
-
-#title-screen {
-    width: 100vw;
-    height: 100vh;
-    padding: 10px 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.stadium {
-    width: 90vw;
-    height: 65vh;
-    max-width: 1100px;
-    background: #263d50;
-    border: 8px solid #a76b3c;
-    overflow: hidden;
-    position: relative;
-}
-
-@media (orientation: portrait) {
-    body::before {
-        content: "PLEASE TURN YOUR DEVICE SIDEWAYS";
-        position: fixed;
-        inset: 0;
-        z-index: 9999;
-        background: #172b22;
-        color: #f5d76e;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        padding: 30px;
-        font-size: 18px;
-    }
-}
-
-h1 {
-    color: #f5d76e;
-    font-size: clamp(22px, 5vw, 48px);
-    text-shadow: 4px 4px #7b4029;
-    margin: 25px 0;
-}
-
-.stadium {
-    width: min(95vw, 850px);
-    height: 450px;
-    background: #263d50;
-    border: 8px solid #a76b3c;
-    overflow: hidden;
-    position: relative;
-}
-
-.crowd {
-    height: 100px;
-    background: repeating-linear-gradient(
-        90deg,
-        #344f67 0px,
-        #344f67 20px,
-        #26394c 20px,
-        #26394c 40px
-    );
-    padding: 30px 0;
-    font-size: 22px;
-}
-
-.field {
-    position: relative;
-    height: 350px;
-    background: #438344;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 100%, 0 100%);
-}
-
-.diamond {
-    position: absolute;
-    width: 230px;
-    height: 230px;
-    background: #b97845;
-    transform: rotate(45deg);
-    bottom: -105px;
-    left: calc(50% - 115px);
-    border: 5px solid white;
-}
-
-.player {
-    position: absolute;
-    font-size: 32px;
-    z-index: 2;
-}
-
-.pitcher {
-    top: 48%;
-    left: 48%;
-}
-
-.batter {
-    bottom: 15px;
-    left: 25%;
-}
-
-.first {
-    bottom: 28%;
-    right: 25%;
-}
-
-.second {
-    top: 35%;
-    right: 42%;
-}
-
-.third {
-    bottom: 28%;
-    left: 25%;
-}
-
-.shortstop {
-    top: 35%;
-    left: 42%;
-}
-
-.outfield1 {
-    top: 12%;
-    left: 20%;
-}
-
-.outfield2 {
-    top: 8%;
-    left: 48%;
-}
-
-.outfield3 {
-    top: 12%;
-    right: 20%;
-}
-
-#start-button {
-    background: #d84b38;
-    color: white;
-    border: 4px solid #8c2e25;
-    padding: 18px;
-    font-family: inherit;
-    font-size: 12px;
-    cursor: pointer;
-    animation: blink 1s infinite;
-}
-
-@keyframes blink {
-    50% {
-        opacity: 0.4;
-    }
-}
 html, body {
     width: 100%;
     height: 100%;
@@ -169,75 +26,153 @@ html, body {
 }
 
 body {
-    position: fixed;
-    inset: 0;
+    background: var(--background);
+    color: var(--white);
+    font-family: 'Press Start 2P', monospace;
 }
+
+/* SCREEN SIZING */
 
 #title-screen,
 #save-screen {
     width: 100%;
-    height: 100%;
-    min-height: 0;
-    overflow: hidden;
-}
-#save-screen {
-    width: 100vw;
     height: 100vh;
-    display: flex;
-    flex-direction: column;
+    height: 100dvh;
+    overflow: hidden;
     align-items: center;
     justify-content: center;
-    gap: 18px;
+    flex-direction: column;
+}
+
+/* TITLE SCREEN */
+
+#title-screen {
+    display: flex;
+    gap: 20px;
     padding: 20px;
-    background: #172b22;
+    background: var(--background);
+}
+
+.title-stadium {
+    width: min(85vw, 900px);
+    height: 55vh;
+    background: var(--dark);
+    border: 5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.baseball-field {
+    width: 90%;
+    height: 85%;
+    background: #438b48;
+    border: 4px solid #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.field-player {
+    font-size: clamp(20px, 4vw, 45px);
+}
+
+.title-panel {
+    text-align: center;
+}
+
+.title-panel h1 {
+    font-size: clamp(18px, 3vw, 32px);
+    margin: 10px;
+    text-shadow: 3px 3px var(--dark);
+}
+
+button {
+    font-family: inherit;
+    color: var(--white);
+    cursor: pointer;
+    border: 3px solid var(--border);
+    background: var(--light-blue);
+    padding: 14px;
+    font-size: 10px;
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+/* SAVE SELECTION SCREEN */
+
+#save-screen {
+    display: none;
+    background: var(--background);
+    padding: 15px;
+    gap: 22px;
 }
 
 #save-screen h1 {
-    margin: 0 0 10px;
-    font-size: clamp(22px, 4vw, 38px);
+    font-size: clamp(17px, 3vw, 29px);
     text-align: center;
+    margin: 0;
+    text-shadow: 3px 3px var(--dark);
 }
 
-#save-screen h2 {
-    margin: 0 0 12px;
-    text-align: center;
-    font-size: 16px;
-}
-
-.save-list {
-    width: min(650px, 80vw);
+.save-container {
+    width: min(720px, 85vw);
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 10px;
 }
 
 .save-row {
     width: 100%;
+    height: 58px;
     display: flex;
-    align-items: center;
-    gap: 12px;
+    align-items: stretch;
+    gap: 10px;
 }
 
 .save-box {
     flex: 1;
-    min-height: 65px;
     display: flex;
     align-items: center;
-    background: #f2eee0;
-    color: #24352a;
-    border: 4px solid #a76b3c;
-    padding: 15px 20px;
-    text-align: left;
-    font-size: 13px;
-}
-
-.save-row button {
-    min-height: 55px;
-    min-width: 65px;
-    margin: 0;
+    padding: 0 20px;
+    background: var(--panel);
+    border: 3px solid var(--border);
+    color: var(--white);
+    font-size: 12px;
 }
 
 .delete-button {
-    background: #b52e2e;
-    border-color: #791e1e;
+    width: 52px;
+    background: var(--red);
+    border-color: var(--border);
+    font-size: 16px;
+}
+
+.new-game-button {
+    width: 145px;
+    background: var(--light-blue);
+    border-color: var(--border);
+    font-size: 9px;
+}
+
+/* PORTRAIT NOTICE */
+
+@media (orientation: portrait) {
+    body::after {
+        content: "PLEASE TURN YOUR DEVICE SIDEWAYS";
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: var(--background);
+        color: var(--white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 30px;
+        font-size: 16px;
+    }
 }
