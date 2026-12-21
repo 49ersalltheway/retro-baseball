@@ -6,19 +6,15 @@
     <title>Retro Baseball</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <main id="title-screen">
-
         <h1>RETRO BASEBALL</h1>
 
         <div class="stadium">
             <div class="crowd">🏟️ ⚾ 🏟️ ⚾ 🏟️</div>
-
             <div class="field">
                 <div class="diamond"></div>
-
                 <div class="player pitcher">⚾</div>
                 <div class="player batter">🏏</div>
                 <div class="player first">🧢</div>
@@ -31,13 +27,36 @@
             </div>
         </div>
 
-        <button id="start-button" onclick="startGame()">
+        <button id="start-button" onclick="showSaves()">
             PRESS ANY BUTTON TO START
         </button>
+    </main>
 
+    <main id="save-screen" style="display:none">
+        <h1>RETRO BASEBALL</h1>
+        <h2>SELECT SAVE</h2>
+
+        <div class="save-list">
+            <div class="save-row">
+                <button class="delete-button" onclick="deleteSave(1)">X</button>
+                <div class="save-box" id="save-1">SAVE 1</div>
+                <button onclick="loadSave(1)">LOAD</button>
+            </div>
+
+            <div class="save-row">
+                <button class="delete-button" onclick="deleteSave(2)">X</button>
+                <div class="save-box" id="save-2">SAVE 2</div>
+                <button onclick="loadSave(2)">LOAD</button>
+            </div>
+
+            <div class="save-row">
+                <button class="delete-button" onclick="deleteSave(3)">X</button>
+                <div class="save-box" id="save-3">SAVE 3</div>
+                <button onclick="loadSave(3)">LOAD</button>
+            </div>
+        </div>
     </main>
 
     <script src="script.js"></script>
-
 </body>
 </html>
