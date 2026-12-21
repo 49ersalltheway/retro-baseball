@@ -11,9 +11,9 @@ body {
 }
 
 #title-screen {
-    min-height: 100vh;
-    width: 100%;
-    padding: 15px 25px;
+    width: 100vw;
+    height: 100vh;
+    padding: 10px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -21,12 +21,30 @@ body {
 }
 
 .stadium {
-    width: min(95vw, 1100px);
-    height: min(65vh, 550px);
+    width: 90vw;
+    height: 65vh;
+    max-width: 1100px;
     background: #263d50;
     border: 8px solid #a76b3c;
     overflow: hidden;
     position: relative;
+}
+
+@media (orientation: portrait) {
+    body::before {
+        content: "PLEASE TURN YOUR DEVICE SIDEWAYS";
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: #172b22;
+        color: #f5d76e;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 30px;
+        font-size: 18px;
+    }
 }
 
 h1 {
