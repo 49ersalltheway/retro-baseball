@@ -86,3 +86,8 @@ function abandonCareer() {
     document.getElementById("career-screen").style.display = "none";
     document.getElementById("title-screen").style.display = "flex";
 }
+
+function showNews() {
+    document.getElementById("career-screen").style.display = "none";
+    document.getElementById("news-screen").style.display = "block";
+}
