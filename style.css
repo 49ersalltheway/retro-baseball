@@ -511,3 +511,22 @@ button:active {
     left: 12vw;
     top: 43vh;
 }
+
+/* NEW CAREER — THIRD ROUND OF ADJUSTMENTS */
+
+/* 1. Slightly shrink Random Character text */
+.random-character-button {
+    font-size: clamp(9px, 1vw, 15px) !important;
+    line-height: 1.6;
+}
+
+/* 2. Enlarge the entire main setup */
+.career-top,
+.favorite-panel {
+    transform: scale(1.4);
+}
+
+/* 3. Add a little more separation between name and team panels */
+.favorite-panel {
+    top: 46vh;
+}
