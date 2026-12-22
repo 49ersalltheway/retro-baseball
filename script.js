@@ -76,3 +76,13 @@ document.addEventListener("keydown", function() {
         showSaves();
     }
 });
+
+function abandonCareer() {
+    if (currentSaveNumber !== null) {
+        localStorage.removeItem("retroBaseballSave" + currentSaveNumber);
+        currentSaveNumber = null;
+    }
+
+    document.getElementById("career-screen").style.display = "none";
+    document.getElementById("title-screen").style.display = "flex";
+}
