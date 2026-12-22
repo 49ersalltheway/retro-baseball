@@ -1,4 +1,5 @@
 // RETRO BASEBALL SAVE SYSTEM
+let currentSaveNumber = null;
 
 function showSaves() {
     document.getElementById("title-screen").style.display = "none";
@@ -35,7 +36,8 @@ function createSave(number) {
         saveNumber: number,
         created: true
     }));
-
+currentSaveNumber = number;
+    
     showWelcome();
 }
 
