@@ -540,3 +540,22 @@ button:active {
 .favorite-panel {
     top: 50vh;
 }
+
+/* NEW CAREER — FINAL TEXT ALIGNMENT */
+
+/* 1. Vertically center the name labels and white name boxes */
+.name-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.name-entry {
+    transform: translateY(-1vh);
+}
+
+/* 2. Horizontally center the favorite-team question and checkbox */
+.favorite-start {
+    justify-content: center;
+    gap: 2vw;
+}
