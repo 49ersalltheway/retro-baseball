@@ -402,3 +402,44 @@ button:active {
     left: 63vw;
     width: 14vw;
 }
+
+/* NEW CAREER SCREEN ADJUSTMENTS */
+
+/* 1. Make the back arrow fill its button */
+.back-button {
+    font-size: clamp(20px, 2.5vw, 38px) !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+/* 2. Fit Random Character text inside its button */
+.random-character-button {
+    font-size: clamp(7px, 0.8vw, 12px) !important;
+    line-height: 2;
+    padding: 4px;
+}
+
+/* 3. Enlarge the name, face, and team sections together */
+.career-top,
+.favorite-panel {
+    transform: scale(1.2);
+    transform-origin: top left;
+}
+
+.career-top {
+    left: 15vw;
+}
+
+.favorite-panel {
+    left: 15vw;
+    width: 44vw;
+}
+
+/* 4. Center the title over the enlarged main sections */
+#career-screen > h1 {
+    left: 15vw;
+    width: 69vw;
+    text-align: center;
+}
