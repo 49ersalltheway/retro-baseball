@@ -719,14 +719,6 @@ button:active {
     height: 100dvh;
     overflow: hidden;
     background-color: #079b08;
-    background-image:
-        repeating-linear-gradient(
-            0deg,
-            rgba(0, 80, 0, 0.08) 0px,
-            rgba(0, 80, 0, 0.08) 3px,
-            transparent 3px,
-            transparent 9px
-        );
 }
 
 /* TOP HEADER */
