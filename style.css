@@ -443,3 +443,71 @@ button:active {
     width: 69vw;
     text-align: center;
 }
+
+/* NEW CAREER — SECOND ROUND OF ADJUSTMENTS */
+
+/* 1. Enlarge Random Character and Continue text */
+.random-character-button,
+.career-continue {
+    font-size: clamp(11px, 1.25vw, 19px) !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Keep Random Character on two lines */
+.random-character-button {
+    flex-direction: column;
+    line-height: 1.8;
+}
+
+/* 2. Center all three bottom buttons */
+.back-button {
+    left: 5% !important;
+}
+
+.random-character-button {
+    left: 50% !important;
+    transform: translateX(-50%);
+}
+
+.career-continue {
+    left: auto !important;
+    right: 5%;
+}
+
+/* 3. Add breathing room inside the name panel */
+.name-panel {
+    padding-top: 5vh;
+}
+
+.name-entry {
+    height: 7vh;
+    margin-bottom: 1vh;
+}
+
+/* Add room inside the favorite team panel */
+.favorite-panel {
+    padding-top: 5vh;
+}
+
+.favorite-start {
+    margin-top: 4vh;
+}
+
+/* 4. Enlarge and reposition the main setup */
+.career-top,
+.favorite-panel {
+    transform: scale(1.3);
+}
+
+.career-top {
+    left: 12vw;
+    top: 13vh;
+}
+
+.favorite-panel {
+    left: 12vw;
+    top: 43vh;
+}
