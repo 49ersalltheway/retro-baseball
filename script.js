@@ -91,3 +91,8 @@ function showNews() {
     document.getElementById("career-screen").style.display = "none";
     document.getElementById("news-screen").style.display = "block";
 }
+
+function showTutorial() {
+    document.getElementById("news-screen").style.display = "none";
+    document.getElementById("tutorial-screen").style.display = "block";
+}
