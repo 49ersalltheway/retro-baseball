@@ -639,3 +639,72 @@ button:active {
     font-size: clamp(10px, 1.3vw, 18px);
 }
 
+/* TUTORIAL SCREEN */
+
+#tutorial-screen {
+    display: none;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    background: var(--background);
+}
+
+/* DIMMED BACKGROUND */
+
+.tutorial-background {
+    position: absolute;
+    inset: 0;
+    background: var(--dark);
+    opacity: 0.55;
+}
+
+/* TUTORIAL MESSAGE */
+
+.tutorial-message {
+    position: absolute;
+    top: 30%;
+    left: 11%;
+    width: 78%;
+    height: 38%;
+    border: 5px solid var(--white);
+    background: var(--background);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2vh 2vw;
+    text-align: center;
+}
+
+.tutorial-message h2 {
+    font-size: clamp(13px, 1.8vw, 25px);
+    margin: 0;
+}
+
+.tutorial-message p {
+    font-size: clamp(9px, 1.5vw, 19px);
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* TUTORIAL BUTTONS */
+
+.tutorial-buttons {
+    position: absolute;
+    bottom: 5%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 11%;
+}
+
+.tutorial-buttons button {
+    width: 22%;
+    height: 11vh;
+    background: var(--background);
+    border: 4px solid var(--white);
+    font-size: clamp(9px, 1.3vw, 18px);
+}
