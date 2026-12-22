@@ -96,3 +96,8 @@ function showTutorial() {
     document.getElementById("news-screen").style.display = "none";
     document.getElementById("tutorial-screen").style.display = "block";
 }
+
+function showHomeScreen() {
+    document.getElementById("tutorial-screen").style.display = "none";
+    document.getElementById("home-screen").style.display = "block";
+}
