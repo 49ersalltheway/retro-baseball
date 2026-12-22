@@ -530,3 +530,13 @@ button:active {
 .favorite-panel {
     top: 46vh;
 }
+
+/* NEW CAREER — FINAL POSITION ADJUSTMENT */
+
+.career-top {
+    top: 17vh;
+}
+
+.favorite-panel {
+    top: 50vh;
+}
