@@ -217,144 +217,188 @@ button:active {
     padding: 18px;
 }
 
-/* NEW CAREER SETUP SCREEN */
+/* NEW CAREER SCREEN */
 
 #career-screen {
     display: none;
+    position: relative;
     width: 100%;
     height: 100vh;
     height: 100dvh;
-    padding: 20px 45px;
+    overflow: hidden;
     background: var(--background);
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 16px;
-    position: relative;
 }
 
-#career-screen h1 {
-    font-size: clamp(18px, 3vw, 30px);
+/* TITLE */
+
+#career-screen > h1 {
+    position: absolute;
+    top: 3vh;
+    left: 18vw;
+    width: 44vw;
+    margin: 0;
+    text-align: center;
+    font-size: clamp(13px, 1.5vw, 24px);
     text-shadow: 3px 3px var(--dark);
-    margin: 0 0 5px;
 }
 
-.career-layout {
-    width: min(850px, 85vw);
+/* TOP PANELS */
+
+.career-top {
+    position: absolute;
+    top: 15vh;
+    left: 18vw;
     display: flex;
-    gap: 18px;
+    gap: 1.2vw;
     align-items: stretch;
 }
 
-.career-left {
-    flex: 2;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-.career-name-box,
-.career-team-box,
-.career-face-box {
-    background: var(--panel);
+.name-panel,
+.face-panel,
+.favorite-panel {
+    position: relative;
     border: 3px solid var(--white);
-    padding: 14px;
+    background: transparent;
 }
 
-.career-name-box {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 10px;
-    min-height: 130px;
+.name-panel {
+    width: 44vw;
+    height: 20vh;
+    padding: 4vh 2vw 1vh;
 }
 
-.career-field {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-.career-label {
-    font-size: clamp(8px, 1vw, 11px);
-    line-height: 1.8;
-    text-align: center;
-}
-
-.career-value {
-    min-width: 130px;
-    min-height: 34px;
+.face-panel {
+    width: 12.5vw;
+    height: 20vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 8px;
-    background: var(--dark);
-    border: 2px solid var(--white);
-    font-size: clamp(9px, 1.2vw, 13px);
 }
 
-.career-team-box {
-    min-height: 100px;
+.name-panel h2,
+.face-panel h2,
+.favorite-panel h2 {
+    position: absolute;
+    top: -11px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 0 12px;
+    background: var(--background);
+    font-size: clamp(9px, 1vw, 15px);
+    white-space: nowrap;
+}
+
+.name-entry {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 10px;
+    gap: 2vw;
+    height: 6vh;
 }
 
-.career-face-box {
+.name-entry label {
+    width: 11vw;
+    font-size: clamp(7px, 0.75vw, 12px);
+}
+
+.name-input {
     flex: 1;
-    min-width: 150px;
-    min-height: 130px;
+    height: 4.5vh;
     display: flex;
-    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 15px;
+    padding: 0 12px;
+    background: #f2f2f2;
+    color: var(--dark);
+    font-size: clamp(8px, 0.8vw, 13px);
 }
+
+/* FACE PREVIEW */
 
 .face-preview {
-    width: 85px;
-    height: 85px;
+    width: 65%;
+    height: 65%;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--dark);
+    background: var(--green);
     border: 3px solid var(--white);
-    font-size: 35px;
+    font-size: clamp(25px, 4vw, 55px);
 }
 
-.random-character-button {
-    width: 33%;
-    min-height: 55px;
+/* FAVORITE TEAM */
+
+.favorite-panel {
+    position: absolute;
+    top: 40vh;
+    left: 18vw;
+    width: 44vw;
+    height: 23vh;
+    padding: 4vh 2vw 1vh;
+}
+
+.team-options {
     display: flex;
-    flex-direction: column;
+    align-items: center;
+    gap: 2vw;
+}
+
+.team-name {
+    width: 65%;
+    height: 5vh;
+    display: flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
-    font-size: 9px;
+    border: 2px solid var(--white);
+    font-size: clamp(8px, 0.9vw, 14px);
 }
 
-.career-buttons {
-    position: absolute;
-    bottom: 18px;
-    left: 5%;
-    right: 5%;
+.change-team {
+    width: 25%;
+    height: 5vh;
+    padding: 5px;
+    background: transparent;
+    font-size: clamp(7px, 0.75vw, 12px);
+}
+
+.favorite-start {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 2vw;
+    margin-top: 3vh;
+    font-size: clamp(7px, 0.8vw, 12px);
+}
+
+.favorite-checkbox {
+    width: 2vw;
+    height: 2vw;
+    max-width: 24px;
+    max-height: 24px;
+    border: 2px solid var(--white);
+}
+
+/* BOTTOM BUTTONS */
+
+.career-bottom button {
+    position: absolute;
+    bottom: 2vh;
+    height: 9vh;
+    background: transparent;
+    border: 3px solid var(--white);
+    font-size: clamp(8px, 0.9vw, 14px);
 }
 
 .back-button {
-    width: 33%;
-    min-height: 55px;
-    background: var(--red);
-    font-size: 24px;
+    left: 2.7vw;
+    width: 5vw;
+}
+
+.random-character-button {
+    left: 34vw;
+    width: 14vw;
+    line-height: 2;
 }
 
 .career-continue {
-    width: 33%;
-    min-height: 55px;
-    background: var(--light-blue);
+    left: 63vw;
+    width: 14vw;
 }
