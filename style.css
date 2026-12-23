@@ -754,6 +754,7 @@ button:active {
 }
 .coin-display {
     transform: translateY(5px);
+    height: 40px;
 }
 
 /* UPCOMING GAMES */
